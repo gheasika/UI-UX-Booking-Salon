@@ -35,9 +35,6 @@ Dokumentasi hasil pengerjaan proyek tersedia dalam file PDF berikut:
 
 Dokumen tersebut berisi laporan perancangan aplikasi UI/UX Booking Salon.
 
-## Tools yang Digunakan
-
-Disesuaikan dengan tools yang digunakan selama proses perancangan.
 
 ## Pengembang
 
